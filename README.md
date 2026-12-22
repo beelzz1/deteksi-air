@@ -25,3 +25,4 @@ Tambahkan foto Anda ke folder `data/dataset/{bukan_air,air_jernih,keruh,sangat_k
 .\.venv\Scripts\python.exe -m src.train
 ```
 "# deteksi-air" 
+"# deteksi-air" 
